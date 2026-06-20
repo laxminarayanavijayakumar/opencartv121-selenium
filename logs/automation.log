@@ -1,0 +1,48 @@
+00:44:35.817 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - ***** Starting TC002_LoginTest *****
+00:44:35.863 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - ***** Going To Login Page *****
+00:44:36.840 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - ***** Logging In Using User Credentials *****
+00:44:38.150 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - ***** Chicking Curect User Email *****
+00:44:39.258 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - ***** Ending TC002_LoginTest *****
+00:46:53.650 [TestNG-tests-1] INFO  testCases.TC001_AccountRegisterTest - *****Starting TC001_AccountRegisterTest*****
+00:46:59.189 [TestNG-tests-2] INFO  testCases.TC001_AccountRegisterTest - *****Starting TC001_AccountRegisterTest*****
+00:47:00.234 [TestNG-tests-1] INFO  testCases.TC001_AccountRegisterTest - Clicked on Register Link...
+00:47:00.305 [TestNG-tests-1] INFO  testCases.TC001_AccountRegisterTest - Providing Customers Details...
+00:47:02.730 [TestNG-tests-2] INFO  testCases.TC001_AccountRegisterTest - Clicked on Register Link...
+00:47:02.732 [TestNG-tests-2] INFO  testCases.TC001_AccountRegisterTest - Providing Customers Details...
+00:47:05.555 [TestNG-tests-1] INFO  testCases.TC001_AccountRegisterTest - Validating Expected Message...
+00:47:14.607 [TestNG-tests-1] INFO  testCases.TC001_AccountRegisterTest - ***** Finish TC001_AccountRegistrationTest *****
+00:47:22.534 [TestNG-tests-2] INFO  testCases.TC002_LoginTest - ***** Starting TC002_LoginTest *****
+00:47:22.543 [TestNG-tests-2] INFO  testCases.TC002_LoginTest - ***** Going To Login Page *****
+00:47:22.608 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - ***** Starting TC002_LoginTest *****
+00:47:22.609 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - ***** Going To Login Page *****
+00:47:25.879 [TestNG-tests-2] INFO  testCases.TC002_LoginTest - ***** Logging In Using User Credentials *****
+23:08:50.322 [main] INFO  testCases.TC001_AccountRegisterTest - *****Starting TC001_AccountRegisterTest*****
+23:08:53.668 [main] INFO  testCases.TC001_AccountRegisterTest - Clicked on Register Link...
+23:08:53.683 [main] INFO  testCases.TC001_AccountRegisterTest - Providing Customers Details...
+23:09:00.793 [main] INFO  testCases.TC001_AccountRegisterTest - Validating Expected Message...
+23:09:04.310 [main] INFO  testCases.TC001_AccountRegisterTest - ***** Finish TC001_AccountRegistrationTest *****
+23:09:15.274 [main] INFO  testCases.TC002_LoginTest - ***** Starting TC002_LoginTest *****
+23:09:15.277 [main] INFO  testCases.TC002_LoginTest - ***** Going To Login Page *****
+23:09:18.554 [main] INFO  testCases.TC002_LoginTest - ***** Logging In Using User Credentials *****
+23:09:19.905 [main] INFO  testCases.TC002_LoginTest - ***** Chicking Curect User Email *****
+23:09:21.024 [main] INFO  testCases.TC002_LoginTest - ***** Ending TC002_LoginTest *****
+23:59:42.470 [main] INFO  testCases.TC001_AccountRegisterTest - *****Starting TC001_AccountRegisterTest*****
+23:59:45.294 [main] INFO  testCases.TC001_AccountRegisterTest - Clicked on Register Link...
+23:59:45.303 [main] INFO  testCases.TC001_AccountRegisterTest - Providing Customers Details...
+23:59:49.603 [main] INFO  testCases.TC001_AccountRegisterTest - Validating Expected Message...
+23:59:50.314 [main] INFO  testCases.TC001_AccountRegisterTest - ***** Finish TC001_AccountRegistrationTest *****
+23:59:56.137 [main] INFO  testCases.TC002_LoginTest - ***** Starting TC002_LoginTest *****
+23:59:56.138 [main] INFO  testCases.TC002_LoginTest - ***** Going To Login Page *****
+23:59:56.765 [main] INFO  testCases.TC002_LoginTest - ***** Logging In Using User Credentials *****
+23:59:57.927 [main] INFO  testCases.TC002_LoginTest - ***** Chicking Curect User Email *****
+23:59:58.812 [main] INFO  testCases.TC002_LoginTest - ***** Ending TC002_LoginTest *****
+00:07:24.394 [main] INFO  testCases.TC001_AccountRegisterTest - *****Starting TC001_AccountRegisterTest*****
+00:07:27.047 [main] INFO  testCases.TC001_AccountRegisterTest - Clicked on Register Link...
+00:07:27.058 [main] INFO  testCases.TC001_AccountRegisterTest - Providing Customers Details...
+00:07:31.063 [main] INFO  testCases.TC001_AccountRegisterTest - Validating Expected Message...
+00:07:31.662 [main] INFO  testCases.TC001_AccountRegisterTest - ***** Finish TC001_AccountRegistrationTest *****
+00:07:36.645 [main] INFO  testCases.TC002_LoginTest - ***** Starting TC002_LoginTest *****
+00:07:36.646 [main] INFO  testCases.TC002_LoginTest - ***** Going To Login Page *****
+00:07:37.236 [main] INFO  testCases.TC002_LoginTest - ***** Logging In Using User Credentials *****
+00:07:38.281 [main] INFO  testCases.TC002_LoginTest - ***** Chicking Curect User Email *****
+00:07:39.267 [main] INFO  testCases.TC002_LoginTest - ***** Ending TC002_LoginTest *****
